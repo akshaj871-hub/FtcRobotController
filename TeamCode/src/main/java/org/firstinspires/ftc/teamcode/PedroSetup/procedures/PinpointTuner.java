@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.pedro.procedures;
+package org.firstinspires.ftc.teamcode.PedroSetup.procedures;
 
 import com.pedropathing.math.Pose;
 import com.pedropathing.revhub.localizers.PinpointConfig;
@@ -106,7 +106,7 @@ class PinpointCustomPodScalar extends TuningOpMode<Double> {
     }
 }
 
-class PinpointForwardDirection extends TuningOpMode<Boolean> {
+class   PinpointForwardDirection extends TuningOpMode<Boolean> {
     String name;
     PinpointTuner.PodType podType;
     OptionalDouble customPodScalar;

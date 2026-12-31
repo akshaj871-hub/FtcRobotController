@@ -22,10 +22,14 @@ plugins {
 allprojects {
     repositories {
         mavenCentral()
+        maven { url "https://maven.pedropathing.com/" }
+        maven { url "https://repo.dairy.foundation/releases/" }
         google()
     }
 }
 
 repositories {
     mavenCentral()
+    maven { url "https://maven.pedropathing.com/" }
+    maven { url "https://repo.dairy.foundation/releases/" }
 }
